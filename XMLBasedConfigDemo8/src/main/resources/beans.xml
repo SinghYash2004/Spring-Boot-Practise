@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!--    <bean id="paymentService"-->
+<!--          class="in.YashPratapStrikes.PaymentService">-->
+<!--        <constructor-arg index = "0" value="Razorpay" />-->
+<!--        <constructor-arg index = "1" value="3"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="orderService"-->
+<!--          name = "orderServiceBean1, orderServiceBean2"-->
+<!--          class="in.YashPratapStrikes.OrderService">-->
+<!--        <property name="paymentService" ref = "paymentService"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="orderService1" class="in.YashPratapStrikes.OrderService"/>-->
+
+    <bean id="upiPaymentService" class = "in.YashPratapStrikes.payment.UPIPaymentService"/>
+    <bean id="cardPaymentService" class = "in.YashPratapStrikes.payment.CardPaymentService"/>
+    <bean id ="orderServiceMul" class = "in.YashPratapStrikes.OrderServiceMul">
+        <constructor-arg ref = "cardPaymentService"/>
+    </bean>
+</beans>

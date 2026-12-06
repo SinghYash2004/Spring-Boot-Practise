@@ -1,0 +1,16 @@
+spring:
+  application:
+    name : profileDemo18
+
+server:
+  port : 9090
+
+app:
+  welcome:
+    message : Hello, Welcome to my application
+    code: 200
+    users:
+      - Yash
+      - Pratap
+      - Singh
+      - Rathore

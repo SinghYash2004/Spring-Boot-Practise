@@ -1,0 +1,331 @@
+08-Oct-2026 01:20:04.092 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 01:20:04.095 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 01:20:04.095 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 01:20:04.095 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 01:20:04.095 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 01:20:04.097 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 01:20:04.097 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 01:20:04.097 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 01:20:04.097 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 01:20:04.098 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 01:20:04.098 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 01:20:04.103 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 01:20:04.103 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 01:20:04.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 01:20:04.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 01:20:04.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 01:20:04.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 01:20:04.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 01:20:04.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 01:20:04.112 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 01:20:04.287 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 01:20:04.303 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [325] milliseconds
+08-Oct-2026 01:20:04.342 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 01:20:04.342 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 01:20:04.352 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 01:20:04.542 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [188] ms
+08-Oct-2026 01:20:04.543 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 01:20:05.407 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [864] ms
+08-Oct-2026 01:20:05.408 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 01:20:05.435 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [27] ms
+08-Oct-2026 01:20:05.436 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 01:20:05.462 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [26] ms
+08-Oct-2026 01:20:05.463 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 01:20:05.481 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [18] ms
+08-Oct-2026 01:20:05.485 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 01:20:05.501 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1197] milliseconds
+08-Oct-2026 02:25:41.594 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 02:25:41.970 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [376] ms
+08-Oct-2026 02:26:20.428 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:26:20.434 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Oct-2026 02:26:20.452 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:26:20.460 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:26:25.415 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 02:26:25.417 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 02:26:25.417 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 02:26:25.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 02:26:25.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 02:26:25.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 02:26:25.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 02:26:25.418 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 02:26:25.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 02:26:25.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:26:25.419 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 02:26:25.429 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 02:26:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 02:26:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 02:26:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 02:26:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 02:26:25.430 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 02:26:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:26:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:26:25.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 02:26:25.441 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 02:26:25.625 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:26:25.644 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [349] milliseconds
+08-Oct-2026 02:26:25.682 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 02:26:25.683 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 02:26:25.700 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 02:26:25.926 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [223] ms
+08-Oct-2026 02:26:25.926 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 02:26:25.955 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [29] ms
+08-Oct-2026 02:26:25.955 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 02:26:26.273 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [318] ms
+08-Oct-2026 02:26:26.273 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 02:26:26.314 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [41] ms
+08-Oct-2026 02:26:26.314 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 02:26:26.344 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [29] ms
+08-Oct-2026 02:26:26.344 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 02:26:26.364 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [20] ms
+08-Oct-2026 02:26:26.367 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:26:26.385 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [739] milliseconds
+08-Oct-2026 02:34:07.153 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/crud-app]
+08-Oct-2026 02:34:17.195 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 02:34:17.282 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [88] ms
+08-Oct-2026 02:34:37.524 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:34:37.531 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Oct-2026 02:34:37.539 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:34:37.544 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:34:41.192 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 02:34:41.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 02:34:41.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 02:34:41.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:34:41.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 02:34:41.203 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:34:41.204 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:34:41.205 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 02:34:41.213 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 02:34:41.396 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:34:41.420 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [349] milliseconds
+08-Oct-2026 02:34:41.460 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 02:34:41.460 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 02:34:41.477 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 02:34:41.690 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [208] ms
+08-Oct-2026 02:34:41.691 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 02:34:41.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [26] ms
+08-Oct-2026 02:34:41.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 02:34:42.005 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [287] ms
+08-Oct-2026 02:34:42.005 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 02:34:42.045 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [40] ms
+08-Oct-2026 02:34:42.045 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 02:34:42.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [27] ms
+08-Oct-2026 02:34:42.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 02:34:42.091 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [18] ms
+08-Oct-2026 02:34:42.095 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:34:42.111 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [689] milliseconds
+08-Oct-2026 02:37:56.396 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:37:56.401 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Oct-2026 02:37:56.417 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:37:56.426 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:39:46.872 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 02:39:46.876 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 02:39:46.876 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 02:39:46.876 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 02:39:46.877 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 02:39:46.877 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 02:39:46.877 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 02:39:46.877 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 02:39:46.877 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 02:39:46.878 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:39:46.878 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:39:46.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 02:39:46.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 02:39:46.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 02:39:46.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 02:39:46.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 02:39:46.886 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:39:46.886 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 02:39:46.886 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 02:39:46.895 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 02:39:47.061 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:39:47.081 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [327] milliseconds
+08-Oct-2026 02:39:47.116 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 02:39:47.116 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 02:39:47.137 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 02:39:47.368 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [229] ms
+08-Oct-2026 02:39:47.369 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 02:39:47.398 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [29] ms
+08-Oct-2026 02:39:47.398 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 02:39:47.672 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [274] ms
+08-Oct-2026 02:39:47.673 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 02:39:47.707 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [33] ms
+08-Oct-2026 02:39:47.707 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 02:39:47.730 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [23] ms
+08-Oct-2026 02:39:47.731 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 02:39:47.748 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [16] ms
+08-Oct-2026 02:39:47.751 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 02:39:47.772 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [688] milliseconds
+08-Oct-2026 03:54:48.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 03:54:48.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 03:54:48.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 03:54:48.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 03:54:48.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 03:54:48.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 03:54:48.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 03:54:48.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 03:54:48.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 03:54:48.579 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 03:54:48.579 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 03:54:48.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 03:54:48.591 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 03:54:48.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 03:54:48.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 03:54:48.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 03:54:48.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 03:54:48.592 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 03:54:48.602 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 03:54:48.820 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 03:54:48.842 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [421] milliseconds
+08-Oct-2026 03:54:48.894 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 03:54:48.895 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 03:54:48.915 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 03:54:49.196 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [278] ms
+08-Oct-2026 03:54:49.198 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 03:54:49.232 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [35] ms
+08-Oct-2026 03:54:49.233 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 03:54:49.589 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [356] ms
+08-Oct-2026 03:54:49.590 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 03:54:49.629 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [39] ms
+08-Oct-2026 03:54:49.629 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 03:54:49.662 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [33] ms
+08-Oct-2026 03:54:49.662 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 03:54:49.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [23] ms
+08-Oct-2026 03:54:49.689 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 03:54:49.722 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [877] milliseconds
+08-Oct-2026 04:02:14.250 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:02:14.258 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Oct-2026 04:02:14.281 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:02:14.293 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:02:27.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 04:02:27.376 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 04:02:27.376 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 04:02:27.376 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 04:02:27.376 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 04:02:27.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 04:02:27.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 04:02:27.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 04:02:27.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 04:02:27.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:02:27.379 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:02:27.391 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 04:02:27.391 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 04:02:27.391 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 04:02:27.391 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 04:02:27.392 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 04:02:27.393 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 04:02:27.393 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:02:27.393 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:02:27.393 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 04:02:27.402 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 04:02:27.612 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:02:27.632 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [398] milliseconds
+08-Oct-2026 04:02:27.673 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 04:02:27.673 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 04:02:27.695 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 04:02:27.942 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [244] ms
+08-Oct-2026 04:02:27.943 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 04:02:27.973 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [30] ms
+08-Oct-2026 04:02:27.973 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 04:02:28.297 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [324] ms
+08-Oct-2026 04:02:28.298 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 04:02:28.340 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [42] ms
+08-Oct-2026 04:02:28.340 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 04:02:28.372 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [32] ms
+08-Oct-2026 04:02:28.373 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 04:02:28.394 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [21] ms
+08-Oct-2026 04:02:28.397 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:02:28.415 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [781] milliseconds
+08-Oct-2026 04:06:17.619 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:06:17.627 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+08-Oct-2026 04:06:17.648 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:06:17.660 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:06:44.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.60
+08-Oct-2026 04:06:44.160 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Sep 9 2026 22:35:59 UTC
+08-Oct-2026 04:06:44.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.60.0
+08-Oct-2026 04:06:44.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+08-Oct-2026 04:06:44.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+08-Oct-2026 04:06:44.162 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+08-Oct-2026 04:06:44.162 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-26.0.2.1
+08-Oct-2026 04:06:44.162 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.2.1+1-7
+08-Oct-2026 04:06:44.163 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+08-Oct-2026 04:06:44.163 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:06:44.163 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:06:44.172 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\conf\logging.properties
+08-Oct-2026 04:06:44.172 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+08-Oct-2026 04:06:44.172 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+08-Oct-2026 04:06:44.172 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+08-Oct-2026 04:06:44.172 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60
+08-Oct-2026 04:06:44.173 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\temp
+08-Oct-2026 04:06:44.181 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Mullvad VPN\resources;C:\Program Files\Java\jdk-26.0.2.1\bin;C:\Users\singh\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\singh\AppData\Local\Programs\Python\Python311\;C:\Users\singh\AppData\Local\Microsoft\WindowsApps;C:\Users\singh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Tools\apache-maven-3.9.9\bin;C:\Tools\apache-maven-3.9.11\bin;C:\Users\singh\AppData\Roaming\npm;C:\Users\singh\AppData\Local\Programs\Antigravity\bin;C:\Users\singh\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\singh\AppData\Local\GitHubDesktop\bin;C:\Users\singh\AppData\Local\Programs\Antigravity IDE\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;;.]
+08-Oct-2026 04:06:44.379 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:06:44.398 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [367] milliseconds
+08-Oct-2026 04:06:44.443 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+08-Oct-2026 04:06:44.443 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.60]
+08-Oct-2026 04:06:44.464 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war]
+08-Oct-2026 04:06:44.704 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\crud-app.war] has finished in [238] ms
+08-Oct-2026 04:06:44.705 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs]
+08-Oct-2026 04:06:44.735 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\docs] has finished in [30] ms
+08-Oct-2026 04:06:44.736 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples]
+08-Oct-2026 04:06:45.052 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\examples] has finished in [316] ms
+08-Oct-2026 04:06:45.052 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager]
+08-Oct-2026 04:06:45.101 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\host-manager] has finished in [48] ms
+08-Oct-2026 04:06:45.101 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager]
+08-Oct-2026 04:06:45.129 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\manager] has finished in [28] ms
+08-Oct-2026 04:06:45.129 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT]
+08-Oct-2026 04:06:45.148 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Spring Boot Notes Coder Army\TOMCAT\apache-tomcat-10.1.60\webapps\ROOT] has finished in [19] ms
+08-Oct-2026 04:06:45.153 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+08-Oct-2026 04:06:45.171 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [770] milliseconds
