@@ -21,5 +21,4 @@ public class Student {
     @ManyToOne
     @JoinColumn(name = "dept_id")
     private Department department;
-
 }
