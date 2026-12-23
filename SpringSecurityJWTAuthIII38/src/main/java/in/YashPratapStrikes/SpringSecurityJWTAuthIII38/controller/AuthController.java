@@ -21,7 +21,9 @@ public class AuthController {
     private JwtService jwtService;
     private final ResourceLoader resourceLoader;
 
-    public AuthController(ResourceLoader resourceLoader, JwtService jwtService, AuthenticationManager authenticationManager) {
+    public AuthController(ResourceLoader resourceLoader,
+                          JwtService jwtService,
+                          AuthenticationManager authenticationManager) {
         this.resourceLoader = resourceLoader;
         this.jwtService = jwtService;
         this.authenticationManager = authenticationManager;
