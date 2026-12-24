@@ -14,7 +14,7 @@ public class SecurityConfig {
                                                    CustomOidcUserService customOidcUserService){
         httpSecurity.authorizeHttpRequests(
                 auth->
-                        auth.requestMatchers("/")
+                        auth.requestMatchers("/", "/index.html", "/style.css", "/script.js")
                                 .permitAll()
                                 .anyRequest()
                                 .authenticated()
@@ -23,8 +23,8 @@ public class SecurityConfig {
                         oauth.userInfoEndpoint(userInfo ->
                                 userInfo.oidcUserService(customOidcUserService)
                         )
-                                .defaultSuccessUrl("/profile", true)
-                );
+                                .defaultSuccessUrl("/", true)
+                ).logout(logout -> logout.logoutSuccessUrl("/"));;
 
         return httpSecurity.build();
     }

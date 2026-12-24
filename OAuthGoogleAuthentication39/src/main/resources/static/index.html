@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in with Google</title>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
+
+<main><div class="card">
+    <div class="flow" aria-hidden="true">
+        <span class="node">You</span><span class="wire"><i></i></span>
+        <span class="node g">G</span><span class="wire two"><i></i></span>
+        <span class="node">App</span>
+    </div>
+    <div id="avatar" class="avatar" hidden><span></span><i aria-hidden="true">✓</i></div>
+    <h1>sign in<b>.</b></h1>
+    <p id="status" role="status">Checking login...</p>
+
+    <a id="login" class="btn" href="/oauth2/authorization/google" hidden>Sign in with Google</a>
+
+    <section id="profile" hidden>
+        <dl>
+            <div><dt>Name</dt><dd id="name"></dd></div>
+            <div><dt>Email</dt><dd id="email"></dd></div>
+            <div><dt>Provider</dt><dd id="provider"></dd></div>
+            <div><dt>Internal user ID</dt><dd id="internalUserId"></dd></div>
+            <div><dt>Google subject</dt><dd id="subject"></dd></div>
+        </dl>
+        <a class="btn" href="/logout">Log out</a>
+    </section>
+
+    <button id="openFlow" class="btn ghost" type="button">See the sign-in flow</button>
+</div></main>
+
+<dialog id="flowDialog" aria-labelledby="flowTitle">
+    <header>
+        <h2 id="flowTitle">how sign-in works<b>.</b></h2>
+        <button id="closeFlow" class="btn" type="button">Close</button>
+    </header>
+    <p><strong>OAuth 2.0</strong> lets an app get limited access on your behalf. <strong>OIDC</strong> (OpenID Connect) is a layer on top of it that tells the app <em>who you are</em>.</p>
+    <ol>
+        <li><h3>You click “Sign in with Google”</h3><p>Your browser requests <code>/oauth2/authorization/google</code> from Spring Boot.</p></li>
+        <li><h3>Spring sends you to Google</h3><p>A redirect carries <code>client_id</code>, <code>redirect_uri</code>, <code>response_type=code</code>, <code>scope=openid profile email</code>, plus <code>state</code> (blocks forged requests) and <code>nonce</code> (blocks token replay).</p></li>
+        <li><h3>You sign in at Google</h3><p>Your password goes only to Google. This app never sees it.</p></li>
+        <li><h3>Google returns an authorization code</h3><p>The browser is redirected to <code>/login/oauth2/code/google?code=…&amp;state=…</code>. The code is short-lived and single-use. It is not a token.</p></li>
+        <li><h3>Spring swaps the code for tokens</h3><p>After checking <code>state</code>, the server calls Google directly with the code and client secret (and a PKCE verifier, if enabled). The browser is not involved in this call.</p></li>
+        <li><h3>Google sends the tokens</h3><p>The <strong>ID token</strong> is a signed JWT saying who you are. The <strong>access token</strong> lets the app call Google APIs such as UserInfo.</p></li>
+        <li><h3>Spring verifies the ID token</h3><p>It checks the signature with Google’s public keys, then issuer, audience, expiry and <code>nonce</code>.</p></li>
+        <li><h3>Your user is saved</h3><p><code>CustomOidcUserService</code> calls <code>registerOrUpdate</code>. You are identified by provider plus <code>sub</code>, not by email.</p></li>
+        <li><h3>A session starts</h3><p>Your browser gets a <code>JSESSIONID</code> cookie and is redirected to <code>/</code>. Google’s tokens stay on the server.</p></li>
+        <li><h3>Your profile loads</h3><p><code>script.js</code> requests <code>/profile</code>. The cookie identifies you, and the server returns your details as JSON.</p></li>
+    </ol>
+</dialog>
+<script src="/script.js"></script>
+</body>
+</html>

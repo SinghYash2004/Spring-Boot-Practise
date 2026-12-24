@@ -2,6 +2,7 @@ package in.YashPratapStrikes.OAuthGoogleAuthentication39.service;
 
 import in.YashPratapStrikes.OAuthGoogleAuthentication39.entity.User;
 import in.YashPratapStrikes.OAuthGoogleAuthentication39.repository.UserRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.security.oauth2.core.oidc.user.OidcUser;
 import org.springframework.stereotype.Service;
 
@@ -16,6 +17,7 @@ public class UserService {
         this.userRepository = userRepository;
     }
 
+    @Transactional
     public User registerOrUpdate(String provider,
                                  OidcUser oidcUser){
         String providerSubject = oidcUser.getSubject();

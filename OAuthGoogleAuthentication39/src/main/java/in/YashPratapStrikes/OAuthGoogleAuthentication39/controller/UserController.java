@@ -5,8 +5,6 @@ import in.YashPratapStrikes.OAuthGoogleAuthentication39.service.UserService;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.core.oidc.user.OidcUser;
 import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.HashMap;
@@ -20,14 +18,14 @@ public class UserController {
         this.userService = userService;
     }
 
-    @GetMapping("/")
-    public String home(){
-        return """
-                Public Home
-                
-                Login Using : localhost:8080/oauth2/authorization/google
-                """;
-    }
+//    @GetMapping("/")
+//    public String home(){
+//        return """
+//                Public Home
+//
+//                Login Using : localhost:8080/oauth2/authorization/google
+//                """;
+//    }
 
     @GetMapping("/profile")
     public Map<String, Object> profile(@AuthenticationPrincipal OidcUser oidcUser){
